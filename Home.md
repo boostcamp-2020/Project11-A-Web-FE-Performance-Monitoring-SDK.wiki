@@ -1,1 +1,11 @@
-Welcome to the Project11-A-Web-FE-Performance-Monitoring-SDK wiki!
+# 🎉 11조 위키에 오신 것을 환영합니다. 🎉
+
+## 👨‍💻 참여자
+
+`J005` : 강석민
+`J049` : 김원호
+`J050` : 김은빈
+`J071` : 문혜라
+
+
+## 문서 목록 
