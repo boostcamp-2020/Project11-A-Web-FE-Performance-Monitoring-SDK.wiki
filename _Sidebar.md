@@ -19,7 +19,9 @@
 
 ### Daily Scrum
 <details><summary> 1주차</summary>
+</details>
 
 ### Daily 회고
 <details><summary> 1주차</summary>
+</details>
 
