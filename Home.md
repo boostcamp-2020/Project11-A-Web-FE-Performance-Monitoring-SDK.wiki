@@ -22,7 +22,7 @@
 
 | |월|화|수|목|금|
 |-|-|-|-|-|-|
-|`11월`||[17]()|18|19|20|
+|`11월`||[17](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5B201117%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)|18|19|20|
 | |23|24|25|26|27|
 | |30|||||
 
