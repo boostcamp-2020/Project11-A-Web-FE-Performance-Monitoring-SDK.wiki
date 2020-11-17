@@ -10,12 +10,16 @@
 [📁 Directory Structure]()<br/>
 [📦 DataBase](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/DataBase-ERD)
 
-
-
 ### 📚 Ground Rule
 
 [Team Rule]()<br/>
 [GitHub Rule]()<br/>
 [Commit Convention]()<br/>
 [Coding Convention]()<br/>
+
+### Daily Scrum
+<details><summary> 1주차</summary>
+
+### Daily 회고
+<details><summary> 1주차</summary>
 
