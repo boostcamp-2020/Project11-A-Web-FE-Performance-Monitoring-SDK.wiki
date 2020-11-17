@@ -5,7 +5,7 @@
 
 ### 📆 Planning
 
-[화면기획서](https://docs.google.com/presentation/d/1kDzYuudlQgtdf-d0ztKUQrvd2_S9X5IVtNgsSpD48OM/edit?usp=sharing)<br/>
+[🖥 화면기획서](https://docs.google.com/presentation/d/1kDzYuudlQgtdf-d0ztKUQrvd2_S9X5IVtNgsSpD48OM/edit?usp=sharing)<br/>
 [📕 API Document]()<br/>
 [📁 Directory Structure]()<br/>
 [📦 DataBase]()
