@@ -1,7 +1,7 @@
 ### Web-FE-Performance-Monitoring
 
 
-### [🏠 Home](https://github.com/boostcamp-2020/IssueTracker-06/wiki)
+### [🏠 Home](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki)
 
 ### 📆 Planning
 
