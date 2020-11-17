@@ -36,7 +36,7 @@
 ### 📅 그룹 회고 
 | |월|화|수|목|금|
 |-|-|-|-|-|-|
-|`11월`|[16](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5Bday01%5D-%EC%9D%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)|[17]()|18|19|20|
+|`11월`|[16](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5Bday01%5D-%EC%9D%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)|[17](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5Bday02%5D-%EC%9D%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)|18|19|20|
 | |23|24|25|26|27|
 | |30|||||
 
