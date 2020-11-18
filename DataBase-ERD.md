@@ -6,6 +6,6 @@
 
 [One to Squillions](https://gist.github.com/amyberman3/49a287d19027258dd3ac#file-gistfile1-txt)
 
-- Event - P5
-- Issue - P5
-- Comment - P2
+- Event - One to Squillions
+- Issue - One to Squillions
+- Comment - One to Many
