@@ -16,6 +16,7 @@
 
 ### 📝 기술 관련 문서
  - [Sentry](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/Sentry)
+ - [우리의 SDK는 어떻게 데이터를 보낼 것인가 ?](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/SDK-%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EB%B3%B4%EB%82%BC-%EA%B2%83-%EC%9D%B8%EA%B0%80.)
 
 ### 🗓️ 한주 계획 
 - [Week1](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5Bday01%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
