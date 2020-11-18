@@ -5,10 +5,10 @@
 
 ### 📆 Planning
 
-[🖥 화면기획서](https://docs.google.com/presentation/d/1kDzYuudlQgtdf-d0ztKUQrvd2_S9X5IVtNgsSpD48OM/edit?usp=sharing)<br/>
-[📕 API Document]()<br/>
-[📁 Directory Structure]()<br/>
-[📦 DataBase](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/DataBase-ERD)
+[🖥 &nbsp;화면기획서](https://docs.google.com/presentation/d/1kDzYuudlQgtdf-d0ztKUQrvd2_S9X5IVtNgsSpD48OM/edit?usp=sharing)<br/>
+[📕 &nbsp;API Document]()<br/>
+[📁 &nbsp;Directory Structure]()<br/>
+[📦 &nbsp;DataBase](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/DataBase-ERD)
 
 ### 📚 Ground Rule
 
