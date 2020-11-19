@@ -1,4 +1,4 @@
-![](https://i.imgur.com/WvJ15no.png)
+![](https://i.imgur.com/Gw3hq46.png)
 
 [draw.io](https://drive.google.com/file/d/14elOPPhfOTyovmCpAlSrS9SePZFULx5W/view?usp=sharing)
 
