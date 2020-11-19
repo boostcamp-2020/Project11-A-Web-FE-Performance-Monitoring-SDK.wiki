@@ -3,7 +3,7 @@
 
 ### [🏠 &nbsp;Home](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki)
 
-### 📆 &nbsp;Planning
+### [📆 &nbsp;Planning](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/ToDo-List)
 
 [🖥 &nbsp;화면기획서](https://docs.google.com/presentation/d/1kDzYuudlQgtdf-d0ztKUQrvd2_S9X5IVtNgsSpD48OM/edit?usp=sharing)<br/>
 [📕 &nbsp;API Document]()<br/>
