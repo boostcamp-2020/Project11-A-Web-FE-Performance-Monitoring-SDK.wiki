@@ -1,20 +1,22 @@
-# 🎉 11조 위키에 오신 것을 환영합니다. 🎉
 
-## 👨‍💻 참여자
+# 🐾 SAntry
+Sentry-like 프로젝트
+> Sentry는 에러 tracing을 통해 어플리케이션을 모니터링 할 수 있는 플랫폼입니다
 
-`J005` : 강석민
-`J049` : 김원호
-`J050` : 김은빈
-`J071` : 문혜라
+## 👨🏻‍💻 참여자 👩🏻‍💻
+
+`J005 강석민` 최대한 작은 성능으로 최대의 효율을 내보고 싶습니다<br>
+`J049 김원호` pm2 클러스터링, 보안, 멋진 로고를 만들어보고 싶습니다<br>
+`J050 김은빈` 프론트 렌더링 최적화 및 재사용성 높은 컴포넌트 구현을 해보고 싶습니다<br>
+`J071 문혜라` 견고한 서버로 최대의 효율을 내보고 싶습니다
 
 
-## 📚 문서 목록 
+### 🤙🏻 우리의 약속들
 
-### 👨‍👨‍👧‍👧 우리의 약속들
-
- - [ground rule](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+저희는 [ground rule](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)을 바탕으로 즐겁게 프로젝트합니다 🙌🏻
 
 ### 📝 기술 관련 고민들
+> 프로젝트를 진행중에 다음과 같은 고민들이 있었습니다. 
  - [Sentry](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/Sentry)
  - [우리의 SDK는 어떻게 데이터를 보낼 것인가 ?](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/SDK-%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EB%B3%B4%EB%82%BC-%EA%B2%83-%EC%9D%B8%EA%B0%80.)
  - [회원가입 과정](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EA%B3%BC%EC%A0%95)
@@ -24,6 +26,7 @@
 - [Week1](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5Bday01%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 
 ### 📅 데일리 스크럼
+매일 아침 15분간 데일리 스크럼을 통해 서로의 상황을 공유하고 하루 계획을 세웁니다.
 
 | |월|화|수|목|금|
 |-|-|-|-|-|-|
