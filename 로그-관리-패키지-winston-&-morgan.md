@@ -1,6 +1,6 @@
 ## 트렌드
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9a9916a1-c6b1-4629-bca6-3bbb5360e5c1/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9a9916a1-c6b1-4629-bca6-3bbb5360e5c1/Untitled.png)
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9a9916a1-c6b1-4629-bca6-3bbb5360e5c1/Untitled.png](https://i.imgur.com/r682jct.png)
 
 ## Express에서의 사용
 
