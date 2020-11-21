@@ -10,7 +10,7 @@
 [📁 &nbsp;Directory Structure]()<br/>
 [📦 &nbsp;DataBase](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/DataBase-ERD)
 
-### 📚 Ground Rule
+### 🛡 Ground Rule
 
 [Team Rule](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)<br/>
 [GitHub Rule]()<br/>
@@ -35,3 +35,4 @@
 - [201120 금요일](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201120-%ED%9A%8C%EA%B3%A0)
 </details>
 
+### 📚 Study
