@@ -35,4 +35,4 @@
 - [201120 금요일](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201120-%ED%9A%8C%EA%B3%A0)
 </details>
 
-### 📚 Study
+### [📚 Study](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%F0%9F%93%9A-Study)
