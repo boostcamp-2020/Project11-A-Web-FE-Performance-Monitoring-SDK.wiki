@@ -60,7 +60,7 @@ pm2 cluster mode에서는 session이나 websocket이 동작 하지 않는다. (�
 
 ---
 
-- **힘들었던 점 1** : 
+- **힘들었던 점 1** :  사실 reload 명령어의 맹신하면 안된다. https://engineering.linecorp.com/ko/blog/pm2-nodejs/
 
 
 ---
