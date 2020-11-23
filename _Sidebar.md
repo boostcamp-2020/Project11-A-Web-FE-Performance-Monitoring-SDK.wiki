@@ -24,6 +24,11 @@
 - [201118 수요일](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201118-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [201119 목요일](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201119-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
+<details><summary> 2주차</summary>
+
+- [201123 월요일](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201123-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+</details>
 
 ### Daily 회고
 <details><summary> 1주차</summary>
@@ -33,6 +38,12 @@
 - [201118 수요일](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201118-%ED%9A%8C%EA%B3%A0)
 - [201119 목요일](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201119-%ED%9A%8C%EA%B3%A0)
 - [201120 금요일](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201120-%ED%9A%8C%EA%B3%A0)
+</details>
+
+<details><summary> 1주차</summary>
+
+- [201123 월요일]()
+
 </details>
 
 ### [📚 Study](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%F0%9F%93%9A-Study)
