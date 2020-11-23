@@ -49,29 +49,13 @@ Sentry-like 프로젝트
 ### 📅 데일리 스크럼
 매일 아침 15분간 데일리 스크럼을 통해 서로의 상황을 공유하고 하루 계획을 세웁니다.
 
-| |월|화|수|목|금|
-|-|-|-|-|-|-|
-|`11월`||[17](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5B201117%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)|[18](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201118-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[19](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201119-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|20|
-| |[23](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201123-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|24|25|26|27|
-| |30|||||
-
-
-| |월|화|수|목|금|
-|-|-|-|-|-|-|
-|`12월`||1|2|3|4|
-| |5|6|7|8|9|
-||10|11|12|13|14|
+|11월|12월|
+|--|--|
+|<table> <tr><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th></tr><tr><td></td><td>[17](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5B201117%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)</td><td>[18](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201118-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)</td><td>[19](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201119-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)</td><td>20</td></tr><tr><td>[23](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201123-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)</td><td>24</td><td>25</td><td>26</td><td>27</td></tr><tr><td>30</td><td></td><td></td><td></td><td></td></tr> </table>| <table> <tr><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th></tr><tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr><tr><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td></tr> </table>|
 
 ### 📅 데일리 회고 
-| |월|화|수|목|금|
-|-|-|-|-|-|-|
-|`11월`|[16](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5Bday01%5D-%EC%9D%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)|[17](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5Bday02%5D-%EC%9D%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)|[18](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201118-%ED%9A%8C%EA%B3%A0)|[19](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki)|[20](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201120-%ED%9A%8C%EA%B3%A0)|
-| |[23](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201123-%ED%9A%8C%EA%B3%A0)|24|25|26|27|
-| |30|||||
+매일 저녁 15분간 그 날의 진행상황을 되돌아보며 하루를 회고합니다.
 
-
-| |월|화|수|목|금|
-|-|-|-|-|-|-|
-|`12월`||1|2|3|4|
-| |5|6|7|8|9|
-||10|11|12|13|14|
+|11월|12월|
+|--|--|
+|<table> <tr><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th></tr><tr><td>[16](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5Bday01%5D-%EC%9D%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)</td><td>[17](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5Bday02%5D-%EC%9D%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)</td><td>[18](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201118-%ED%9A%8C%EA%B3%A0)</td><td>[19](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki)</td><td>[20](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201120-%ED%9A%8C%EA%B3%A0)</td></tr><tr><td>[23](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201123-%ED%9A%8C%EA%B3%A0)</td><td>24</td><td>25</td><td>26</td><td>27</td></tr><tr><td>30</td><td></td><td></td><td></td><td></td></tr> </table>| <table> <tr><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th></tr><tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr><tr><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td></tr> </table>|
