@@ -67,7 +67,7 @@ Sentry-like 프로젝트
 | |월|화|수|목|금|
 |-|-|-|-|-|-|
 |`11월`|[16](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5Bday01%5D-%EC%9D%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)|[17](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5Bday02%5D-%EC%9D%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)|[18](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201118-%ED%9A%8C%EA%B3%A0)|[19](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki)|[20](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201120-%ED%9A%8C%EA%B3%A0)|
-| |23|24|25|26|27|
+| |[23](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201123-%ED%9A%8C%EA%B3%A0)|24|25|26|27|
 | |30|||||
 
 
