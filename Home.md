@@ -4,25 +4,19 @@ Sentry-like 프로젝트
 > Sentry는 에러 tracing을 통해 어플리케이션을 모니터링 할 수 있는 플랫폼입니다
 
 ### 👨🏻‍💻 참여자 👩🏻‍💻
-#### J005 [강석민](https://github.com/Kangsukmin)
+#### J005 [강석민](https://github.com/Kangsukmin) 🔥 도전! |  최대한 작은 성능으로 최대의 효율을 내는 서버 만들어보기<br>
+
 > 항상 `1인자`를 목표로 합니다. 부캠 1인자에서 깃헙 1인자로! <br>
 
-🔥 도전! |  최대한 작은 성능으로 최대의 효율을 내는 서버 만들어보기<br>
-
-#### J049 [김원호](https://github.com/gitdog01)
+#### J049 [김원호](https://github.com/gitdog01) 🔥 도전! | pm2 클러스터링, 보안, 멋진 로고를 만들어보기
 > DM해.<br>
 
-🔥 도전! | pm2 클러스터링, 보안, 멋진 로고를 만들어보기
-
-#### J050 [김은빈](https://github.com/Eunbin-Kim)
+#### J050 [김은빈](https://github.com/Eunbin-Kim) 🔥 도전! | 프론트 렌더링 최적화, 테스트 코드 구현해서 견고하게 만들어보기
 > 저는 11조의 여왕님입니다. DM 주실땐 세 번 생각하고 해주세요. <br>
 
-🔥 도전! | 프론트 렌더링 최적화, 테스트 코드 구현해서 견고하게 만들어보기
 
-#### J071 [문혜라](https://github.com/maong0927)
+#### J071 [문혜라](https://github.com/maong0927) 🔥 도전! | 견고한 서버로 최대의 효율을 내보기
 > 광안리 핵주먹이라고 불러주세요👊🏻. <br>
-
-🔥 도전! | 견고한 서버로 최대의 효율을 내보기
 
 ---
 
@@ -31,7 +25,8 @@ Sentry-like 프로젝트
 저희는 [ground rule](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)을 바탕으로 즐겁게 프로젝트합니다 🙌🏻
 
 ### 📝 기술 관련 고민들
-> 프로젝트를 진행중에 다음과 같은 고민들이 있었습니다. 
+<details><summary> 프로젝트를 진행중에 다음과 같은 고민들이 있었습니다. </summary>
+
  - [Sentry](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/Sentry)
  - [우리의 SDK는 어떻게 데이터를 보낼 것인가 ?](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/SDK-%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EB%B3%B4%EB%82%BC-%EA%B2%83-%EC%9D%B8%EA%B0%80.)
  - [회원가입 과정](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EA%B3%BC%EC%A0%95)
@@ -39,11 +34,15 @@ Sentry-like 프로젝트
  - [어떤 server를 쓸 것인가](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%EC%96%B4%EB%96%A4-server%EB%A5%BC-%EC%93%B8-%EA%B2%83%EC%9D%B8%EA%B0%80)
  - [MongoDB only vs MongoDB Mongoose](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/MongoDB-only-vs-MongoDB---Mongoose)
  - [test coverage 에 대해서](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/test-coverage-%EC%97%90-%EB%8C%80%ED%95%B4%EC%84%9C)
-### 📚기술 관련 공부들
- - [모아보기 페이지](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%F0%9F%93%9A-Study)
+</details>
+
+### 📚 기술 관련 공부들
+ 사용할 기술에 대해 학습한 내용은 정리하여 함께 [공유](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%F0%9F%93%9A-Study)합니다.
+
 ---
 
 ### 🗓️ 한주 계획 
+매주 월요일 다같이 한 주 계획을 세웁니다.
 - [Week1](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5Bday01%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 - [Week2](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5Bday06%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 
