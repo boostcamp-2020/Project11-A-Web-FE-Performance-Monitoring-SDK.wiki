@@ -42,7 +42,7 @@
 
 <details><summary> 2주차</summary>
 
-- [201123 월요일]()
+- [201123 월요일](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201123-%ED%9A%8C%EA%B3%A0)
 
 </details>
 
