@@ -41,6 +41,7 @@ Sentry-like 프로젝트
 
 ### 🗓️ 한주 계획 
 - [Week1](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5Bday01%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
+- [Week2](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5Bday06%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 
 ### 📅 데일리 스크럼
 매일 아침 15분간 데일리 스크럼을 통해 서로의 상황을 공유하고 하루 계획을 세웁니다.
