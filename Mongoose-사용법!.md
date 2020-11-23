@@ -48,6 +48,7 @@ const kittySchema = new mongoose.Schema({
 4. Model 로 우리 스키마를 컴파일링 시키쟝!  ( 참고로 Model 은 document 를 만들 수 있는 class )
 
 ```jsx
+const Kitten = mongoose.model('Kitten', kittySchema);
 const silence = new Kitten({ name: 'Silence' });
 console.log(silence.name); // 'Silence'
 ```
