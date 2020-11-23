@@ -37,6 +37,7 @@ Sentry-like 프로젝트
  - [회원가입 과정](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EA%B3%BC%EC%A0%95)
  - [Token 저장: Local storage vs Cookie](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/Token-%EC%A0%80%EC%9E%A5:-Local-storage-vs-Cookie)
  - [어떤 server를 쓸 것인가](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%EC%96%B4%EB%96%A4-server%EB%A5%BC-%EC%93%B8-%EA%B2%83%EC%9D%B8%EA%B0%80)
+ - [MongoDB only vs MongoDB Mongoose](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/MongoDB-only-vs-MongoDB---Mongoose)
 ### 📚기술 관련 공부들
  - [모아보기 페이지](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%F0%9F%93%9A-Study)
 ---
