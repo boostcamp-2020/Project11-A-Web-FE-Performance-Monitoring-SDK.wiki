@@ -4,4 +4,4 @@
 - [mongoose](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/Mongoose-%EC%82%AC%EC%9A%A9%EB%B2%95!)
 - [node, express의 http request](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/node,-express%EC%9D%98-http-request)
 - [Material Design과 CSS Frameworks 선택](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/Material-Design-&-React-CSS-Frameworks)
-- [tsc 와 ts-node 의 차이점](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/tsc-%EC%99%80-ts-node-%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90)
+- [tsc 와 ts-node 의 차이점](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/tsc-%EC%99%80-tsnode-%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90)
