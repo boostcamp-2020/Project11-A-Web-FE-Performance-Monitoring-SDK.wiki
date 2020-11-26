@@ -19,6 +19,11 @@
 $ pm2 start server.js
 ```
 &nbsp;다음과 같이 Application 의 서비스를 시작할 수 있습니다.
+npm 을 이용해서 사용한다면, ( npm start 명령어로 시작한다면 )
+```
+$ pm2 start npm -- start
+```
+이렇게 시작하면 됩니다.
 
 ![](https://i.imgur.com/JGs3tB0.png)
 ```
