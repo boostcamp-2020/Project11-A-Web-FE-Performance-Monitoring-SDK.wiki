@@ -65,9 +65,67 @@ pm2 cluster mode에서는 session이나 websocket이 동작 하지 않는다. (�
 
 ---
 
-- **힘들었던 점 1** :  사실 reload 명령어의 맹신하면 안된다. https://engineering.linecorp.com/ko/blog/pm2-nodejs/
+- ** 클러스터링을 사용했을 때와 사용안했을 때의 차이 ** : 테스트 툴인 Artillery 를 이용해서 실험해 보았습니다.
 
+```
+그냥 node 에서 돌릴때
+Summary report @ 18:36:42(+0900) 2020-11-27
+  Scenarios launched:  10000
+  Scenarios completed: 10000
+  Requests completed:  10000
+  Mean response/sec: 356.25
+  Response time (msec):
+    min: 72.8
+    max: 9948.3
+    median: 8895.5
+    p95: 9803.9
+    p99: 9905.3
+  Scenario counts:
+    Message Throw Test: 10000 (100%)
+  Codes:
+    200: 10000
+```
 
+``` 
+PM2 프로세스 한개 일 때
+Summary report @ 18:03:33(+0900) 2020-11-27
+  Scenarios launched:  10000
+  Scenarios completed: 10000
+  Requests completed:  10000
+  Mean response/sec: 359.84
+  Response time (msec):
+    min: 55.1
+    max: 9550.5
+    median: 8545.4
+    p95: 9395.9
+    p99: 9519.9
+  Scenario counts:
+    Message Throw Test: 10000 (100%)
+  Codes:
+    200: 10000
+    
+```
+
+```
+PM2 클러스터링 모드로 프로세스가 4개일 때
+Summary report @ 18:06:38(+0900) 2020-11-27
+  Scenarios launched:  10000
+  Scenarios completed: 10000
+  Requests completed:  10000
+  Mean response/sec: 513.87
+  Response time (msec):
+    min: 3.7
+    max: 187.5
+    median: 6.7
+    p95: 41.5
+    p99: 98.5
+  Scenario counts:
+    Message Throw Test: 10000 (100%)
+  Codes:
+    200: 10000
+
+```
+다음과 같이 성능 향상을 보았다 !
 ---
 
 ## 3. 출처
