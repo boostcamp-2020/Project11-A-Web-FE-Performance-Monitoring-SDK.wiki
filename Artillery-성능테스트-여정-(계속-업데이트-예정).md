@@ -27,6 +27,7 @@ $ artillery dino
 ```
 &nbsp;설치확인을 이렇게 멋진 공룡이 해줍니다.
 
+![](https://i.imgur.com/BPlHA1v.jpg)
 
 
 ```
