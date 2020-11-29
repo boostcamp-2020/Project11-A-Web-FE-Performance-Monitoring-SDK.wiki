@@ -19,11 +19,6 @@
 $ pm2 start server.js
 ```
 &nbsp;다음과 같이 Application 의 서비스를 시작할 수 있습니다.
-npm 을 이용해서 사용한다면, ( npm start 명령어로 시작한다면 )
-```
-$ pm2 start npm -- start
-```
-이렇게 시작하면 됩니다.
 
 ![](https://i.imgur.com/JGs3tB0.png)
 ```
@@ -65,68 +60,86 @@ pm2 cluster mode에서는 session이나 websocket이 동작 하지 않는다. (�
 
 ---
 
-- ** 클러스터링을 사용했을 때와 사용안했을 때의 차이 ** : 테스트 툴인 Artillery 를 이용해서 실험해 보았습니다.
+- **Graceful START/SHUTDOWN** : PM2 의 클러스터 모드를 사용하면서 나는 Graceful 에 대해서 알게 되었다. 무엇이 Graceful 한걸까 ?
+![](https://i.imgur.com/aCMhPLI.jpg)
+
+일단 사전적인 의미는 이렇다. 내가 이곳 저곳에서 찾아본 결과 graceful 한 종료는 종료한다는 의미에 신호를 보내면 사용한것들을 정리하고 종료하는 것을 의미하고 , Graceful 하지 않은 것은 강제로 shutdown 하는 것이라고 한다. ( 데스크톱을 예를 들면, 컴퓨터 끄기를 실행시켜 끄는 것이고, ) Graceful 을 하는 이유는 로직이 제대로 완료 되지 않고 꺼져버리면 생길 수 있는 side effect 를 줄이기 위해서 이다.
+
+프로세스에서는 유닉스 시그널을 바탕으로 만든 신호로 통신한다.
+```
+kill -l
+```
+로 현재 사용할 수 있는 시그널을 확인할 수 있다고 한다.
+우리가 일상적으로 ctl+c (SIGINT), ctl+z (SIGSTOP) 같은 것들이 있다고 한다.
+
+다시 이야기로 돌아와서 우리 프로젝트에 Graceful 하게 종료하고 시작하기 위해서 시작해 보도록하자. 
+
+시그널 이야기가 나온것은 PM2 에서 cluster 모드에서 process 가 종료되었을 때 SIGINT 를 사용하고, 시간안에 끝나지 않으면 SIGKILL 을 하는 설정이 들어있다.
+
+우리는 Cluster 모드일 때 SIGINT 와 SIGKILL 사이의 시간을 조정할 수 있으며, 우리의 코드에서도 SIGINT 일 때 무엇을 할 것 인지 결정할 수 있다.  
 
 ```
-그냥 node 에서 돌릴때
-Summary report @ 18:36:42(+0900) 2020-11-27
-  Scenarios launched:  10000
-  Scenarios completed: 10000
-  Requests completed:  10000
-  Mean response/sec: 356.25
-  Response time (msec):
-    min: 72.8
-    max: 9948.3
-    median: 8895.5
-    p95: 9803.9
-    p99: 9905.3
-  Scenario counts:
-    Message Throw Test: 10000 (100%)
-  Codes:
-    200: 10000
+process.on('SIGINT', function() {
+   db.stop(function(err) {
+     process.exit(err ? 1 : 0);
+   });
+});
 ```
 
-``` 
-PM2 프로세스 한개 일 때
-Summary report @ 18:03:33(+0900) 2020-11-27
-  Scenarios launched:  10000
-  Scenarios completed: 10000
-  Requests completed:  10000
-  Mean response/sec: 359.84
-  Response time (msec):
-    min: 55.1
-    max: 9550.5
-    median: 8545.4
-    p95: 9395.9
-    p99: 9519.9
-  Scenario counts:
-    Message Throw Test: 10000 (100%)
-  Codes:
-    200: 10000
-    
-```
+다음처럼 디비를 끄는 것도 할 수 있다 !!
 
-```
-PM2 클러스터링 모드로 프로세스가 4개일 때
-Summary report @ 18:06:38(+0900) 2020-11-27
-  Scenarios launched:  10000
-  Scenarios completed: 10000
-  Requests completed:  10000
-  Mean response/sec: 513.87
-  Response time (msec):
-    min: 3.7
-    max: 187.5
-    median: 6.7
-    p95: 41.5
-    p99: 98.5
-  Scenario counts:
-    Message Throw Test: 10000 (100%)
-  Codes:
-    200: 10000
+또한 프로세스가 필요 이상으로 오래걸린다면, 설정파일에서 강제로 끄는 설정도 넣을 수 있다. 
 
-```
-다음과 같이 성능 향상을 보았다 !
+ecosystem.config.js 에 pm2 에 설정을 넣을 수 있다.
 
+작성법은
+```
+module.exports = {
+  apps: [
+    {
+      name: 'app',
+      script: 'server.js',
+      instances: 4,
+      exec_mode: 'cluster', // 실행 모드. cluster로 명시하지 않으면 기본 fork 모드가 된다.
+      wait_ready: true, // Node.js 앱으로부터 앱이 실행되었다는 신호를 직접 받겠다는 의미
+      listen_timeout: 50000, // 앱 실행 신호까지 기다릴 최대 시간. ms 단위.
+      kill_timeout: 5000, // 새로운 프로세스 실행이 완료된 후 예전 프로세스를 교체하기까지 기다릴 시간
+      max_memory_restart: '500M',
+      env: {
+        NODE_ENV: 'development',
+      },
+      env_production: {
+        NODE_ENV: 'production',
+        PORT: '8081',
+      },
+    },
+  ],
+}
+```
+사용법은
+```
+$ pm2 [start|restart|stop|delete] ecosystem.config.js
+```
+이다.
+
+
+또 다른 경우는 시작 하는 부분이다. node 가 시작되면 pm2 에게 ready 가 되었다는 명령어를 보내는데 프로세스가 시작될 때 보낸다고 한다. 다만, 이 프로세스가 시작되었다고 모든 서비스를 할 준비가 되어 있는 것은 아니다. ( 프로세스가 시작된거지, DB 도 연결되고 , 뭐 API 불러오는 것들도 있고, 이런 것들은 프로세스가 시작되자마자 같이 사용 가능 상태인 것은 아니다.)
+
+일단, 공식 문서에서는 옵션에 `wait_ready: true` 를 추가하고
+```
+var listener = app.listen(0, function() {
+  console.log('Listening on port ' + listener.address().port);
+  // Here we send the ready signal to PM2
+  process.send('ready');
+});
+```
+다음 처럼 세팅이 모두 끝나고 process.send 를 해주면 됩니다. 다만 child 만들지 않았을 때, process.send 는 정의되지 않았을 수 있기때문에, 조건을 걸어주면 됩니다. 저희 코드에서는 
+```
+    if (typeof process.send === 'function') {
+      process.send('ready');
+    }
+```
+처럼 하면 해결할 수 있습니다.
 
 ---
 
@@ -135,3 +148,5 @@ Summary report @ 18:06:38(+0900) 2020-11-27
 - https://www.npmjs.com/package/pm2
 - https://engineering.linecorp.com/ko/blog/pm2-nodejs/
 - https://short-term.tistory.com/6
+- https://2kindsofcs.tistory.com/53
+- https://blog.rhostem.com/posts/2019-10-23-pm2-graceful-reload
