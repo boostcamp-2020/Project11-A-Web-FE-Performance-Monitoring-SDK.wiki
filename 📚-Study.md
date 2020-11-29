@@ -7,3 +7,4 @@
 - [tsc 와 ts-node 의 차이점](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/tsc-%EC%99%80-tsnode-%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90)
 - [Artillery 성능테스트 여정 (계속 업데이트 예정)](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/Artillery-%EC%84%B1%EB%8A%A5%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%97%AC%EC%A0%95-(%EA%B3%84%EC%86%8D-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%98%88%EC%A0%95))
 - [Axios와 관련된 API 탐구](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/Request-%EC%A0%84%EC%86%A1-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC%EC%97%90-%EA%B4%80%ED%95%9C-%EA%B3%A0%EC%B0%B0-(axios,-got,-superagent))
+- [전략패턴이란?](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%EC%A0%84%EB%9E%B5%ED%8C%A8%ED%84%B4-Strategy-Pattern)
