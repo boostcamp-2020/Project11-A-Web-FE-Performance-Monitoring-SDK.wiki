@@ -18,6 +18,7 @@
 [Coding Convention](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%EC%BD%94%EB%94%A9%EC%BB%A8%EB%B2%A4%EC%85%98)<br/>
 
 ### Daily Scrum
+
 <details><summary> 1주차</summary>
 
 - [201117 화요일](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%5B201117%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
@@ -57,7 +58,7 @@
 
 </details>
 
-<details><summary> 2주차</summary>
+<details><summary> 3주차</summary>
 - [201130 월요일]()
 
 </details>
