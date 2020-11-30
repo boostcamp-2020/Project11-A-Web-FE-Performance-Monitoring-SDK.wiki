@@ -21,7 +21,7 @@
 ```
 $ npm install -g artillery  
 ```
-&nbsp;다음과 같이 global 하게 설정해주어야 사용하기 편하다.
+&nbsp;다음과 같이 global 하게 설정해주어야 사용하기 편하다. ( 퍼미션 denied 가 나온다면, ` --allow-root --unsafe-perm=true ` 옵션을 추가해준다 )
 ```
 $ artillery dino 
 ```
