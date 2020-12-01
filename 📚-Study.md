@@ -9,4 +9,4 @@
 - [Axios와 관련된 API 탐구](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/Request-%EC%A0%84%EC%86%A1-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC%EC%97%90-%EA%B4%80%ED%95%9C-%EA%B3%A0%EC%B0%B0-(axios,-got,-superagent))
 - [전략패턴이란?](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%EC%A0%84%EB%9E%B5%ED%8C%A8%ED%84%B4-Strategy-Pattern)
 - [Lerna Yarn 명령어 정리](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/SDK-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%A0%95%EB%A6%AC)
-- [Node Sentry 와 Express Sentry 차이](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/SDK-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%A0%95%EB%A6%AC)
+- [Node Sentry 와 Express Sentry 차이](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/Node-sentry-%EC%99%80-Express-sentry-%EC%B0%A8%EC%9D%B4)
