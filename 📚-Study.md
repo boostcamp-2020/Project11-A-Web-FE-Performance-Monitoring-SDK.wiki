@@ -10,3 +10,4 @@
 - [전략패턴이란?](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%EC%A0%84%EB%9E%B5%ED%8C%A8%ED%84%B4-Strategy-Pattern)
 - [Lerna Yarn 명령어 정리](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/SDK-%EB%AA%85%EB%A0%B9%EC%96%B4-%EC%A0%95%EB%A6%AC)
 - [Node Sentry 와 Express Sentry 차이](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/Node-sentry-%EC%99%80-Express-sentry-%EC%B0%A8%EC%9D%B4)
+- [서버 자동배포 webhook 사용](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/%EC%84%9C%EB%B2%84-%EC%9E%90%EB%8F%99%EB%B0%B0%ED%8F%AC-%EB%B0%A9%EC%8B%9D)
