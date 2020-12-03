@@ -71,6 +71,7 @@
 - [201130 월요일](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201130--%ED%9A%8C%EA%B3%A0)
 - [201201 화요일](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201201-%ED%9A%8C%EA%B3%A0)
 - [201202 수요일](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201202-%ED%9A%8C%EA%B3%A0)
+- [201203 목요일](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201203-%ED%9A%8C%EA%B3%A0)
 
 </details>
 
