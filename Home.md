@@ -11,7 +11,7 @@ Sentry-like 프로젝트
 #### J049 [김원호](https://github.com/gitdog01) 🔥 도전! | pm2 클러스터링, 보안, 멋진 로고를 만들어보기
 > DM해.<br>
 
-#### J050 [김은빈](https://github.com/Eunbin-Kim) 🔥 도전! | 프론트 렌더링 최적화, 테스트 코드 구현해서 견고하게 만들어보기
+#### J050 [김은빈](https://github.com/Eunbin-Kim) 🔥 도전! | 프론트 렌더링 최적화, 기본에 충실하자!
 > 저는 11조의 여왕님입니다. DM 주실땐 세 번 생각하고 해주세요. <br>
 
 
