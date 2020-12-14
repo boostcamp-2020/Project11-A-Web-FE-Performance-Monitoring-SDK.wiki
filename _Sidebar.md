@@ -104,7 +104,7 @@
 
 <details><summary> 5주차</summary>
 
-- [201214 월요일]()
+- [201214 월요일](https://github.com/boostcamp-2020/Project11-A-Web-FE-Performance-Monitoring-SDK/wiki/201214-%ED%9A%8C%EA%B3%A0)
 
 </details>
 
